@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #ffffff;
+  color: #111;
+}
+
+.tool-card {
+  @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-6 hover:shadow-md transition-shadow duration-200;
+}
+
+.btn-primary {
+  @apply bg-sky-500 hover:bg-sky-600 text-white font-medium py-2.5 px-6 rounded-xl transition-colors duration-150 text-sm;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 hover:bg-gray-200 text-gray-700 font-medium py-2.5 px-6 rounded-xl transition-colors duration-150 text-sm;
+}
+
+.input-base {
+  @apply w-full border border-gray-200 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-sky-400 bg-white transition;
+}
+
+.section-title {
+  @apply text-2xl font-bold text-gray-900;
+}
+
+.section-subtitle {
+  @apply text-gray-500 text-sm mt-1;
+}
+
+/* Drop zone */
+.drop-zone {
+  @apply border-2 border-dashed border-gray-200 rounded-2xl p-10 text-center cursor-pointer hover:border-sky-400 hover:bg-sky-50 transition-all duration-200;
+}
+
+.drop-zone.active {
+  @apply border-sky-500 bg-sky-50;
+}
+
+/* Nav */
+.nav-link {
+  @apply text-sm text-gray-500 hover:text-gray-900 transition-colors duration-150;
+}
+
+/* Article prose */
+.article-body .prose-content h2 {
+  @apply text-lg font-bold text-gray-900 mt-8 mb-3;
+}
+.article-body .prose-content p {
+  @apply text-gray-600 mb-4 leading-relaxed;
+}
+.article-body .prose-content ul {
+  @apply list-disc list-inside space-y-1.5 mb-4 text-gray-600;
+}
+.article-body .prose-content li {
+  @apply leading-relaxed;
+}
+.article-body .prose-content strong {
+  @apply text-gray-800 font-semibold;
+}
+.article-body .prose-content code {
+  @apply bg-gray-100 text-gray-700 px-1.5 py-0.5 rounded text-xs font-mono;
+}
+.article-body .prose-content pre {
+  @apply mb-4;
+}
+.article-body .prose-content table {
+  @apply text-xs;
+}
+.article-body .prose-content a {
+  @apply text-sky-500 hover:underline;
+}
+
+/* Privacy & Terms prose */
+.prose-privacy section h2 {
+  @apply text-base font-semibold text-gray-900 mb-2;
+}
+.prose-privacy ul {
+  @apply list-disc list-inside space-y-1.5 text-gray-600;
+}
+.prose-privacy p {
+  @apply leading-relaxed;
+}
